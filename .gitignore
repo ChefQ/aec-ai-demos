@@ -3,12 +3,19 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .env
-data/
-!data/.gitkeep
 
-# copyrighted / generated / local-only (belt-and-suspenders on top of data/)
+# Data is local-only (copyrighted PDF, generated DB/cache, downloaded IFC),
+# but keep the folder skeleton via .gitkeep so paths exist on a fresh clone.
+data/*
+!data/docs/
+!data/ifc/
+data/docs/*
+!data/docs/.gitkeep
+data/ifc/*
+!data/ifc/.gitkeep
+
+# copyrighted / generated / local-only (belt-and-suspenders on top of the above)
 *.pdf
-data/tree/
 chroma/
 *.lbdb
 *.ladybug
