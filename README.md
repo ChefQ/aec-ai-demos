@@ -163,13 +163,19 @@ python -m aecdemos.cli info # sanity check
 eval run with **no key**. Cypher generation, RAG answers, tree navigation, the
 compliance check, and the router need one LLM provider key.
 
-### The document corpus (bring your own)
+### The compliance document (bring your own)
 
-The retrieval demos target a concrete design code. The reference document used in
-development, **CSA A23.3 "Design of Concrete Structures," is copyrighted and is
-not distributed with this repository.** To run the RAG/compliance retrieval,
-place a PDF you are licensed to use at `data/docs/Concrete.pdf` and run
-`rag build-tree`. The `data/` directory is gitignored.
+The retrieval and compliance demos target a concrete design code. The reference
+document used in development — **CSA A23.3 "Design of Concrete Structures"** — is
+copyrighted and is **not** distributed with this repository.
+
+To run these demos, **place a design/compliance PDF you are licensed to use at
+`data/docs/Concrete.pdf`**, then run `rag build-tree` (and `rag ingest` for the
+naive retriever). The `data/` folder ships with an empty skeleton (`data/docs/`,
+`data/ifc/`); its contents are gitignored.
+
+Not sure which document to use, or want guidance on setting one up? Reach out:
+**seunqcardoso@gmail.com**.
 
 ---
 
