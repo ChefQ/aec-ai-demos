@@ -1,0 +1,13 @@
+[project]
+name = "aecdemos"
+version = "0.1.0"
+description = "AI demos for structural/civil engineering: BIM knowledge graph + text-to-Cypher + guardrail + cited RAG."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.setuptools.packages.find]
+include = ["aecdemos*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

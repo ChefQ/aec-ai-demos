@@ -1,0 +1,44 @@
+[
+  {
+    "question": "What is the minimum area of longitudinal reinforcement for a column?",
+    "expect_keywords": ["longitudinal reinforcement", "gross area", "0.01"],
+    "expect_clause": "10.9",
+    "topic": "columns"
+  },
+  {
+    "question": "What is the minimum concrete cover for reinforcement?",
+    "expect_keywords": ["cover", "reinforcement", "mm"],
+    "expect_clause": "7.9",
+    "topic": "cover"
+  },
+  {
+    "question": "How is one-way shear resistance calculated for a beam?",
+    "expect_keywords": ["shear", "resistance", "concrete"],
+    "expect_clause": "11.3",
+    "topic": "shear"
+  },
+  {
+    "question": "What is the minimum flexural reinforcement required for a beam?",
+    "expect_keywords": ["minimum", "flexural", "reinforcement"],
+    "expect_clause": "10.5.1",
+    "topic": "beams"
+  },
+  {
+    "question": "How is the development length of a reinforcing bar determined?",
+    "expect_keywords": ["development length", "bar", "diameter"],
+    "expect_clause": "12.2",
+    "topic": "development length"
+  },
+  {
+    "question": "What are the requirements for crack control in reinforced concrete members?",
+    "expect_keywords": ["crack control", "reinforcement", "distribution"],
+    "expect_clause": "10.6",
+    "topic": "crack control"
+  },
+  {
+    "question": "What is the maximum spacing of ties for column reinforcement?",
+    "expect_keywords": ["ties", "spacing", "bar"],
+    "expect_clause": "7.6.5",
+    "topic": "columns"
+  }
+]

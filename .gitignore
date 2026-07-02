@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/
+!data/.gitkeep
+
+# copyrighted / generated / local-only (belt-and-suspenders on top of data/)
+*.pdf
+data/tree/
+chroma/
+*.lbdb
+*.ladybug
+
+# editor / OS / office lock files
+.~lock.*#
+.DS_Store
+.idea/
+.vscode/
+
+# ---------------------------------------------------------------------------
+# PRIVATE / not for publication (kept locally, never pushed):
+#   personal presentation material and internal working notes.
+# ---------------------------------------------------------------------------
+*.pptx
+scripts/build_slides*.py
+IMPROVEMENTS.md
+EVAL_RESULTS.md
+NOTES_FOR_REVIEW.md
+PRACTICE_README.md
+
+# half-built web UI from a parallel session (project is CLI-only)
+web/
+tests/test_web_demo.py

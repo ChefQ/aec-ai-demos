@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What load-and-resistance-factor design philosophy does AASHTO LRFD use for bridge superstructures?",
+    "expect_keywords": ["limit state", "load", "resistance", "factor"],
+    "topic": "LRFD"
+  },
+  {
+    "question": "What is the strength design method for reinforced concrete hydraulic structures?",
+    "expect_keywords": ["strength", "reinforced concrete", "factor"],
+    "topic": "concrete"
+  },
+  {
+    "question": "How are load combinations handled in bridge design?",
+    "expect_keywords": ["load combination", "factor"],
+    "topic": "loads"
+  },
+  {
+    "question": "What are the components of a steel girder superstructure?",
+    "expect_keywords": ["girder", "steel", "flange"],
+    "topic": "steel"
+  },
+  {
+    "question": "What is a limit state in structural design?",
+    "expect_keywords": ["limit state", "strength", "service"],
+    "topic": "concepts"
+  }
+]
